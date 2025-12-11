@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Photos - Ke Sugar</title>
+
+  <!-- ✅ CSS chung -->
+  <link rel="stylesheet" href="assets/css/global.css">
+</head>
+
+<body>
+
+  <!-- ✅ JS chung -->
+  <script src="assets/js/global.js"></script>
+
+<div class="page">
+
+  <!-- ✅ HEADER -->
+  <header class="header">
+    <div class="brand-area">
+      <div class="avatar-wrapper">
+        <img src="https://iili.io/fIneulp.md.png" />
+      </div>
+      <div>
+        <div class="brand-title">Ke Sugar</div>
+        <div class="brand-subtitle">Photography & Videography Portfolio</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-item" href="index.html">MAIN</a>
+      <a class="nav-item" href="about.html">ABOUT ME</a>
+      <a class="nav-item" href="photos.html">PHOTOS</a>
+      <a class="nav-item" href="cosplay.html">COSPLAY PHOTOS</a>
+      <a class="nav-item" href="normal.html">NORMAL LIFE</a>
+      <a class="nav-item" href="videos.html">VIDEOS</a>
+      <a class="nav-item" href="service.html">SERVICE & CONTACT</a>
+      <a class="nav-item" href="rules.html">RULES</a>
+    </nav>
+  </header>
+
+  <!-- ✅ GALLERY -->
+  <section class="gallery-section">
+
+    <div class="gallery-background" style="
+      background-image:url('https://iili.io/fIneulp.md.png');
+      background-size:cover;
+      background-position:center;
+      height:500px;
+      position:relative;
+    ">
+
+      <div class="gallery-overlay" style="
+        position:absolute;
+        top:0; left:0;
+        width:100%; height:100%;
+        background-color:rgba(0,0,0,0.35);
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        gap:24px;
+      ">
+
+        <div class="gallery-title argb-title">MY SHOTS</div>
+
+        <div class="gallery-buttons">
+          <a href="cosplay.html">
+            <button class="gallery-button">COSPLAY</button>
+          </a>
+
+          <a href="normal.html">
+            <button class="gallery-button">NON-COSPLAY</button>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
